@@ -40,6 +40,7 @@ nav img {
 nav div {
   display:flex;
   flex-wrap:wrap;
+  align-items:center;
   gap:18px
 }
 nav a {
@@ -50,6 +51,35 @@ nav a {
 }
 nav a:hover {
   color:#ff4b64
+}
+.nav-volframe {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  align-self:center;
+  min-height:36px;
+  padding:8px 18px;
+  border:1px solid #ffffff44;
+  border-radius:20px;
+  background:linear-gradient(120deg,#0a0a8f,#e60023,#0a0a8f);
+  background-size:200% 200%;
+  color:#fff;
+  font-weight:bold;
+  line-height:1;
+  white-space:nowrap;
+  animation:volframe-gradient 4s ease infinite
+}
+nav a.nav-volframe:hover {
+  color:#fff;
+  box-shadow:0 0 16px #e6002380
+}
+@keyframes volframe-gradient {
+  0%,100% {
+    background-position:0% 50%
+  }
+  50% {
+    background-position:100% 50%
+  }
 }
 #progress {
   position:fixed;
