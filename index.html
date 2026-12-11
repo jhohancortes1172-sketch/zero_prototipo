@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ZERO — Character Lab / VOLFRAME</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="progress"></div>
+    <nav><a href="#inicio"><img src="assets/logo-volframe.png" alt="VOLFRAME"></a>
+        <div><a href="#concepto">Concepto</a><a href="#diseno">Diseño</a><a href="#poderes">Poderes</a><a
+                href="#referentes">Referentes</a><a href="#motion">Motion</a></div>
+    </nav>
+    <main>
+        <section class="wrap hero" id="inicio">
+            <div>
+                <div class="tag">Character lab / expediente 01</div>
+                <h1>ZERO<span class="accent">.</span></h1>
+                <p class="lead">Una idea. Infinitas formas.</p>
+                <p>La mascota de VOLFRAME materializa la creatividad audiovisual: versátil, cercana y directa. Cambia de
+                    forma para convertir una intención en una herramienta.</p><a class="btn primary"
+                    href="#poderes">Explorar transformaciones</a> <a class="btn" href="#motion">Ver presentación</a>
+            </div>
+            <div class="stage">
+                <div class="orbit"></div>
+                <div class="orbit b"></div><img src="assets/zero-sticker.png" alt="Diseño original de Zero">
+            </div>
+        </section>
+        <div class="band"><span>IDEA / DISEÑO / ACCIÓN / TRANSFORMACIÓN / VOLFRAME / IDEA / DISEÑO / ACCIÓN /
+                TRANSFORMACIÓN / VOLFRAME / </span></div>
+        <section class="wrap reveal" id="concepto">
+            <div class="tag">01 / Identidad conceptual</div>
+            <h2>De cero a <span class="accent">crear.</span></h2>
+            <p class="lead">Zero representa el punto de partida de una producción: el instante en que una idea todavía
+                puede convertirse en cualquier cosa.</p>
+            <div class="grid">
+                <article class="card">
+                    <div class="num">01 / PROPÓSITO</div>
+                    <h3>Conectar</h3>
+                    <p>Humaniza la productora y acerca los procesos técnicos a públicos distintos.</p>
+                </article>
+                <article class="card">
+                    <div class="num">02 / ARQUETIPO</div>
+                    <h3>Creador + explorador</h3>
+                    <p>Experimenta, resuelve y transforma. Su curiosidad está al servicio del resultado, no del
+                        espectáculo vacío.</p>
+                </article>
+                <article class="card">
+                    <div class="num">03 / VOZ</div>
+                    <h3>Amigable y directa</h3>
+                    <p>Habla con frases breves, verbos activos y humor ligero. Evita tecnicismos innecesarios y promesas
+                        grandilocuentes.</p>
+                </article>
+            </div>
+        </section>
+        <section class="wrap split reveal" id="diseno"><img class="visual" src="assets/zero-sticker.png"
+                alt="Construcción visual del personaje">
+            <div>
+                <div class="tag">02 / Sistema visual</div>
+                <h2>Una silueta que <span class="accent">comunica.</span></h2>
+                <p><b>Forma:</b> contorno puntiagudo y asimétrico que transmite impulso; volumen redondeado que suaviza
+                    su energía. <b>Rostro:</b> ojos expresivos y sonrisa que facilitan la lectura emocional.
+                    <b>Extremidades:</b> guantes claros y calzado rojo refuerzan el gesto y el contraste.
+                    <b>Materialidad:</b> acabado tridimensional de aspecto pulido, entre caricatura y figura
+                    coleccionable.</p>
+                <div class="swatches">
+                    <div class="swatch swatch-blue">Azul<br>#0A0A8F</div>
+                    <div class="swatch swatch-red">Rojo<br>#E60023</div>
+                    <div class="swatch swatch-bg">Fondo<br>#0B0F19</div>
+                    <div class="swatch swatch-white">Blanco<br>#FFFFFF</div>
+                </div>
+                <p class="note">Paleta de marca utilizada en la interfaz; el personaje conserva su degradado original.
+                </p>
+            </div>
+        </section>
+        <section class="wrap reveal">
+            <div class="tag">03 / Personalidad</div>
+            <h2>Actitud en movimiento.</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Versátil</h3>
+                    <div class="meter"><i class="meter-fill meter-fill-100"></i></div>
+                    <p>Se adapta al formato y al objetivo.</p>
+                </div>
+                <div class="card">
+                    <h3>Amigable</h3>
+                    <div class="meter"><i class="meter-fill meter-fill-90"></i></div>
+                    <p>Invita a colaborar sin perder profesionalismo.</p>
+                </div>
+                <div class="card">
+                    <h3>Directo</h3>
+                    <div class="meter"><i class="meter-fill meter-fill-95"></i></div>
+                    <p>Va al punto: idea, acción y entrega.</p>
+                </div>
+            </div>
+            <p class="note">Barras conceptuales de dirección creativa, no mediciones psicométricas.</p>
+        </section>
+        <section class="wrap reveal" id="poderes">
+            <div class="tag">04 / Metamorfosis</div>
+            <h2>El poder de <span class="accent">transformar.</span></h2>
+            <p>Sus transformaciones convierten las etapas de producción en símbolos reconocibles. Selecciona una
+                herramienta para descubrir su función.</p>
+            <div class="power-tabs" role="group" aria-label="Transformaciones"><button class="btn active" data-power="0"
+                    aria-pressed="true">01 Claqueta</button><button class="btn" data-power="1" aria-pressed="false">02
+                    Cámara</button><button class="btn" data-power="2" aria-pressed="false">03 Cuaderno</button></div>
+            <div class="power-view"><img id="powerImg" src="assets/claqueta.jpg" alt="Zero transformado en claqueta">
+                <div aria-live="polite">
+                    <div class="tag" id="powerTag">01 / Acción</div>
+                    <h2 id="powerTitle">Claqueta</h2>
+                    <p id="powerDesc">Marca el inicio de una toma y representa la coordinación entre las áreas del
+                        equipo. Es la señal para pasar de la planificación a la acción.</p>
+                </div>
+            </div>
+        </section>
+        <section class="wrap reveal" id="referentes">
+            <div class="tag">05 / Investigación comparativa</div>
+            <h2>Cinco <span class="accent">referentes.</span></h2>
+            <p>Referencias propuestas para analizar afinidades formales y narrativas, no como afirmación de influencias
+                históricas en la creación original de Zero.</p>
+            <div class="grid">
+                <article class="card ref"><strong>01</strong>
+                    <div>
+                        <h3>Sonic — SEGA</h3>
+                        <p>Silueta en picos, energía y guantes contrastantes. Lección: comunicar velocidad y actitud
+                            desde el contorno.</p><a href="https://www.youtube.com/watch?v=5TcV8h0v-qw" target="_blank"
+                            rel="noopener">Presentación oficial ↗</a>
+                    </div>
+                </article>
+                <article class="card ref"><strong>02</strong>
+                    <div>
+                        <h3>Rayman — Ubisoft</h3>
+                        <p>Expresividad caricaturesca y libertad de movimiento. Lección: priorizar poses legibles y
+                            gestos amplios.</p><a
+                            href="https://www.ubisoft.com/en-us/company/about-us/our-brands/rayman" target="_blank"
+                            rel="noopener">Ubisoft ↗</a>
+                    </div>
+                </article>
+                <article class="card ref"><strong>03</strong>
+                    <div>
+                        <h3>Astro Bot — Team Asobi</h3>
+                        <p>Personaje tecnológico cercano y expresivo. Lección: hacer accesible lo técnico mediante
+                            animación y curiosidad.</p><a
+                            href="https://blog.latam.playstation.com/2024/08/26/la-evolucion-del-adorable-diseno-de-astro-bot/"
+                            target="_blank" rel="noopener">Análisis de diseño oficial ↗</a>
+                    </div>
+                </article>
+                <article class="card ref"><strong>04</strong>
+                    <div>
+                        <h3>Felix the Cat</h3>
+                        <p>Economía de formas y tradición de metamorfosis caricaturesca. Lección: mantener una identidad
+                            reconocible durante el cambio.</p><a
+                            href="https://www.brandsuntapped.com/why-felix-the-cat-is-the-whiskers-in-conversation-with-rafa-macias-universal-products-experiences/"
+                            target="_blank" rel="noopener">Entrevista sobre diseño ↗</a>
+                    </div>
+                </article>
+                <article class="card ref"><strong>05</strong>
+                    <div>
+                        <h3>Dunny — Tristan Eaton / Kidrobot</h3>
+                        <p>Figura de vinilo con silueta constante y múltiples tratamientos visuales. Lección: construir
+                            un sistema adaptable de personaje.</p><a href="https://www.kidrobot.com/collections/dunny"
+                            target="_blank" rel="noopener">Colección oficial ↗</a>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3>La diferencia de Zero</h3>
+                    <p>Su metamorfosis responde específicamente al flujo de producción multimedia y su identidad
+                        cromática pertenece a VOLFRAME.</p>
+                </article>
+            </div>
+        </section>
+        <section class="wrap split reveal" id="motion">
+            <div>
+                <div class="tag">06 / Motion showcase</div>
+                <h2>Zero en <span class="accent">acción.</span></h2>
+                <p>Presentación original del personaje. La animación muestra su capacidad de cambiar de forma y su
+                    carácter expresivo.</p>
+                <p>Principios propuestos: anticipación antes de cada cambio, transición rápida, pausa de reconocimiento
+                    y retorno a la silueta base.</p><button class="btn primary" id="play">Reproducir
+                    presentación</button>
+            </div><video class="video" id="video" controls playsinline preload="metadata"
+                poster="assets/zero-poster.jpg" src="assets/zero-presentandose.mp4"></video>
+        </section>
+        <section class="wrap split reveal"><img class="motion" src="assets/zero-escribiendo.gif"
+                alt="Animación original de Zero escribiendo">
+            <div>
+                <div class="tag">07 / Aplicaciones</div>
+                <h2>Un personaje, muchos formatos.</h2>
+                <p>Microanimaciones web, cortinillas audiovisuales, stickers, publicaciones sociales, piezas educativas
+                    y merchandising. Mantener el rostro, la silueta y el contraste de marca; evitar deformaciones no
+                    intencionales, fondos que resten legibilidad y movimientos que distraigan del contenido.</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="tag">VOLFRAME / Character lab</div><b>ZERO.</b>
+        <p class="footer-tagline">La creatividad no tiene una sola forma.</p><a href="#inicio">Volver al inicio ↑</a>
+    </footer>
+    <script>
+        const powers = [['01 / Acción', 'Claqueta', 'Marca el inicio de una toma y representa la coordinación entre las áreas del equipo. Es la señal para pasar de la planificación a la acción.', 'claqueta'], ['02 / Captura', 'Cámara cinematográfica', 'Representa el rodaje, la mirada creativa y la transformación de una idea en imágenes.', 'camara'], ['03 / Planeación', 'Cuaderno', 'Simboliza la escritura, el guion, el boceto y el registro de ideas antes de producir.', 'cuaderno']]; document.querySelectorAll('[data-power]').forEach(b => b.addEventListener('click', () => { const p = powers[+b.dataset.power]; document.querySelectorAll('[data-power]').forEach(x => { x.classList.toggle('active', x === b); x.setAttribute('aria-pressed', String(x === b)) }); document.querySelector('#powerTag').textContent = p[0]; document.querySelector('#powerTitle').textContent = p[1]; document.querySelector('#powerDesc').textContent = p[2]; const img = document.querySelector('#powerImg'); img.src = 'assets/' + p[3] + '.jpg'; img.alt = 'Zero transformado en ' + p[1]; if (!matchMedia('(prefers-reduced-motion: reduce)').matches) img.animate([{ opacity: .2, transform: 'scale(.96)' }, { opacity: 1, transform: 'scale(1)' }], { duration: 350 }) })); const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target) } }), { threshold: .06 }); document.querySelectorAll('.reveal').forEach(e => obs.observe(e)); addEventListener('scroll', () => { document.querySelector('#progress').style.width = 100 * scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight) + '%' }, { passive: true }); document.querySelector('#play').onclick = () => document.querySelector('#video').play().catch(() => { });
+    </script>
+</body>
+
+</html>
